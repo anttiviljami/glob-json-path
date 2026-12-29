@@ -45,6 +45,6 @@
     "typescript": "^4.9.5"
   },
   "dependencies": {
-    "minimatch": "^9.0.3"
+    "minimatch": "^11.0.30"
   }
 }
